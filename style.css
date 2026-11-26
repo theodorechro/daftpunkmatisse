@@ -1,0 +1,117 @@
+
+
+body {
+    background-color: #1D2E7A;
+    color: white;
+    font-family: Arial, sans-serif;
+    width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 40px;
+}
+
+h1 {
+    color: #FFD700; 
+    text-align: center;
+    font-size: 42px;
+    letter-spacing: 6px;
+    border-bottom: 3px solid #FFD700;
+    padding-bottom: 15px;
+}
+
+h2 {
+    color: #FFD700;
+    border-bottom: 2px solid #555555;
+    padding-bottom: 5px;
+}
+
+h3 {
+    color: #FFD700;
+	border-bottom: 2px solid #555555;
+    padding-bottom: 5px;
+}
+
+
+.menu {
+    background-color: #222222;
+    border: 2px solid #FFD700;
+    padding: 15px;
+    text-align: center;
+}
+
+.menu li {
+    display: inline; 
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.menu a {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+a {
+    color: #FFD700;
+}
+
+
+
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border: 3px solid #FFD700;
+}
+
+.video-container {
+    display: flex;
+    justify-content: center;
+    margin: 30px auto;       
+}
+
+.video-container video {
+    display: block;
+    border: 3px solid #FFD700;
+    width: 100%;          
+    max-width: 500px;   
+    height: auto;
+}
+
+
+
+.video-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1; 
+    overflow: hidden;
+}
+
+
+.video-background video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.content {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white; 
+}
+
+
+
+
+
+
